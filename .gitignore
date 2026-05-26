@@ -1,0 +1,6 @@
+node_modules/
+dist/
+git-probe.ts
+git-commit-maker.ts
+git-util.ts
+.env*

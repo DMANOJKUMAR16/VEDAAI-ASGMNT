@@ -1,0 +1,6 @@
+{
+  "name": "AI Assessment Creator",
+  "description": "High-fidelity exam paper and assessment builder powered by Gemini with multi-format material parsing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

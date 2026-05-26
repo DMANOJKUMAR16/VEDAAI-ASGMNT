@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Playfair Display", Georgia, serif;
+}
+
+/* Custom styles for high-fidelity examination papers & print */
+@media print {
+  /* Set pure-white print canvas background */
+  html, body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    margin: 1.2cm !important; /* Standard academic page margins */
+  }
+
+  /* Force hide all administrative workspace rails, headers, buttons and watermarks */
+  header, 
+  footer, 
+  button, 
+  .print\:hidden,
+  #btn-back-dashboard,
+  #btn-regenerate-paper,
+  #btn-print-pdf {
+    display: none !important;
+  }
+
+  /* Convert exam card to standard structured layout format */
+  #exam-document-printable {
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    max-width: 100% !important;
+  }
+
+  /* Force display line style for student lines */
+  #student-exam-credentials-section {
+    border: none !important;
+    background: transparent !important;
+    padding: 0 !important;
+    margin-bottom: 2rem !important;
+    width: 100% !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    gap: 1rem !important;
+  }
+
+  /* Prevent question items splitting awkwardly across pages */
+  #sections-and-questions-list > div {
+    page-break-inside: avoid !important;
+  }
+
+  /* Support high-fidelity black printing colors */
+  p, span, h1, h2, h3, h4, input {
+    color: #000000 !important;
+  }
+
+  /* Keep input content visible but replace the border with a bottom underline */
+  input {
+    background: transparent !important;
+    border-top: none !important;
+    border-left: none !important;
+    border-right: none !important;
+    border-bottom: 1px calc-color(#000) solid !important;
+    padding-bottom: 2px !important;
+  }
+}
