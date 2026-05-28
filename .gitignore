@@ -1,6 +1,8 @@
 node_modules/
+build/
 dist/
-git-probe.ts
-git-commit-maker.ts
-git-util.ts
+coverage/
+.DS_Store
+*.log
 .env*
+!.env.example
